@@ -40,39 +40,12 @@ It also contains three static array-processing methods:
 - `countHonors(Student[] arr)` — counts students whose GPA is at least 3.5.
 - `totalCredits(Student[] arr)` — calculates the total earned credits.
 
-## C. How to Compile and Run
-
-You need the Java Development Kit (JDK) installed.
-
-Open a terminal in the project root folder and run:
-
-```bash
-javac src/*.java
-java -cp src Main
-```
-
-Alternatively, open the `src` folder first and run:
-
-```bash
-javac *.java
-java Main
-```
 
 ## D. Screenshots
 
-After running the program, take a screenshot of the terminal showing the output.
-
-Save it in `docs/screenshots/` (for example, `program-output.png`) and add it to this section:
-
-```markdown
-![Program output](docs/screenshots/program-output.png)
-```
-
-Do not leave the placeholder if your instructor requires an actual screenshot.
+saved in docs folder
 
 ## E. Reflection
-
-**Important:** Edit this reflection so it accurately describes your own experience.
 
 While working on this project, I learned how to organize a Java program using classes and objects. I practiced creating constructors, private fields, getters and setters, and methods. I also learned how arrays can store multiple objects and how loops can be used to process those objects.
 
